@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/jesusccco"><img src="https://img.shields.io/badge/X-@jesusccco-111827?style=for-the-badge&logo=x&logoColor=white" alt="X profile" /></a>
+  <a href="https://www.linkedin.com/in/ljflores-finance"><img src="https://img.shields.io/badge/LinkedIn-Luis%20Flores-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://github.com/ljflores001"><img src="https://img.shields.io/badge/GitHub-ljflores001-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/Location-Mexico_City-0284c7?style=for-the-badge" alt="Mexico City" />
 </p>
@@ -63,4 +63,4 @@ I'm a finance student and independent builder working at the intersection of **A
 ---
 
 <p align="center"><strong>Research rigor. Product thinking. Practical execution.</strong></p>
-<p align="center"><a href="https://x.com/jesusccco">Connect on X</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/ljflores-finance">Connect on LinkedIn</a></p>
